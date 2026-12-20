@@ -8,6 +8,6 @@ import (
 )
 
 func main() {
-	fmt.Fprintln(os.Stderr, "landfall: not yet implemented — see https://github.com/Dirstral/landfall/issues")
+	fmt.Fprintln(os.Stderr, "landfall: not yet implemented — see https://github.com/elsefind/landfall/issues")
 	os.Exit(1)
 }

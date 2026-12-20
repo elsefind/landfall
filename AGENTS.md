@@ -17,7 +17,7 @@ landfall is a Go, code-navigation-focused MCP server: repository/codebase naviga
 ## Repo map
 
 - `cmd/landfall` - CLI binary entrypoint (stub)
-- `go.mod` - module `github.com/Dirstral/landfall`, Go 1.24, no third-party deps
+- `go.mod` - module `github.com/elsefind/landfall`, Go 1.24, no third-party deps
 - `.github/workflows/go.yml` - CI: `go build` + `go test` on push/PR to `main`
 - `.goreleaser.yml` - GoReleaser build/archive/release config
 - `docs/landfall-prd.md` - product requirements doc referenced by the binary (not yet committed)
@@ -60,4 +60,4 @@ CI (`.github/workflows/go.yml`) runs `go build ./...` then `go test ./...` on Go
 ## Important behavior notes
 
 - The binary is a stub: it writes `not yet implemented` to stderr and exits `1`. This is expected, not a bug.
-- Module path casing is `github.com/Dirstral/landfall` (capital `D`); keep imports consistent with `go.mod` even though the repo slug is lowercase `dirstral/landfall`.
+- Keep imports consistent with the lowercase module path `github.com/elsefind/landfall`.
